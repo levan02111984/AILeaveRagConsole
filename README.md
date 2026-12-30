@@ -1,0 +1,2 @@
+# AILeaveRagConsole
+RAG - Qdrant - VectorDB
